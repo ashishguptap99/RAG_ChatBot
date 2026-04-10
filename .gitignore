@@ -1,0 +1,15 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+chroma_db/
+*.db
+*.sqlite3
+*.log
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+*.ipynb

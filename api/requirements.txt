@@ -1,0 +1,14 @@
+langchain
+langchain-google-genai
+langchain-groq
+langchain-core
+langchain_community
+langchain_chroma
+docx2txt
+pypdf
+python-multipart
+fastapi
+uvicorn
+python-dotenv
+google-genai
+sentence-transformers
